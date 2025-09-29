@@ -233,3 +233,30 @@ footer a:hover {
     padding: 0 2rem;
   }
 }
+
+body.dark-mode {
+  background-color: #121212;
+  color: #eee;
+}
+
+body.dark-mode header {
+  background: linear-gradient(to right, #222, #444);
+}
+
+body.dark-mode nav {
+  background: #111;
+}
+
+body.dark-mode nav a {
+  color: #eee;
+}
+
+body.dark-mode .card {
+  background: #1e1e1e;
+  border: 1px solid #444;
+}
+
+body.dark-mode footer {
+  background: #000;
+  color: #aaa;
+}
